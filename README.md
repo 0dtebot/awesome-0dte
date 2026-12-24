@@ -67,6 +67,8 @@ A 0DTE bot that does not know about half days or the broker's cutoff times can h
 - [exchange_calendars](https://github.com/gerrymanoim/exchange_calendars) — trading sessions, holidays and early closes for many exchanges.
 - [pandas_market_calendars](https://github.com/rsheftel/pandas_market_calendars) — market calendars as pandas schedules.
 - [0DTE exit time calculator](https://0dtebot.com/0dte-exit-time-calculator) — the latest safe exit time for any date, including half days and broker lead times.
+- [0DTE expected move calculator](https://0dtebot.com/0dte-expected-move-calculator) — today's 1-sigma move from implied volatility or the at-the-money straddle, plus the chance of touching a level before the close.
+- [0DTE position size calculator](https://0dtebot.com/0dte-position-size-calculator) — contracts that fit a risk budget, and the loss if the option expires worthless.
 
 ## Honest strategy tests
 
