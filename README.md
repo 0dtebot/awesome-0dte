@@ -78,7 +78,6 @@ A 0DTE bot that does not know about half days or the broker's cutoff times can h
 
 ## Safety tools for 0DTE bots
 
-- [0DTE Bot Safety Kit](https://github.com/0dtebot/0dte-bot-safety-kit) — MIT-licensed Python helpers: exit deadline from the exchange calendar, capped limit prices, stale-quote check and an exit guard that confirms the position is flat.
 - [How 0DTE options really behave](https://0dtebot.com/lesson-1) — free lesson on time decay, gamma, spreads and the close, written for bot builders.
 
 ## Contributing
